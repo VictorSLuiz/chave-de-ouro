@@ -1,0 +1,398 @@
+# Internet, Protocolos e Segurança de Sistemas de Informação 
+
+## Introdução
+
+### Slide 1 - Capa
+
+![Escudo de segurança digital](imagens/slide-1.jpg)
+
+- Título: Internet, Protocolos e Segurança de Sistemas de Informação.
+- Nome da instituição: Proz Escola Técnica
+- Disciplina: Segurança da Informação
+- Data da apresentação: 18/12/2026
+
+### Slide 2 - O que é Segurança da Informação?
+
+![Proteção de dados e cadeado](imagens/slide-2.jpg)
+
+- Conjunto de práticas utilizadas para proteger dados e informações.
+- Busca evitar acessos não autorizados, alterações indevidas e perda de informações.
+- Protege pessoas, empresas e instituições.
+- Exemplo: proteção dos dados bancários e das senhas de usuários.
+
+### Slide 3 - Por que a segurança é tão importante?
+
+![Ameaças digitais e ataques cibernéticos](imagens/slide-3.jpg)
+
+- Crescimento do uso da internet.
+- Aumento das transações digitais.
+- Armazenamento de dados pessoais na internet.
+- Crescimento dos golpes e ataques cibernéticos.
+- Exemplos de ameaças cotidianas:
+	- Clonagem de WhatsApp.
+	- Golpes bancários.
+	- Links falsos.
+	- Roubo de senhas.
+	- Vazamento de dados.
+
+## Tema 1 - Segurança da Informação e suas características
+
+### Slide 4 - Dados x Informação
+
+![Dados e informação digital](imagens/slide-4.jpg)
+
+- Dados: elementos isolados, sem interpretação.
+- Informação: dados organizados e interpretados, gerando significado.
+- Exemplo:
+	- Dado: 25, 30, 35.
+	- Informação: temperaturas registradas durante três dias.
+
+### Slide 5 - Os cinco pilares da Segurança da Informação
+
+![Cinco pilares da segurança](imagens/slide-5.jpg)
+
+- Confidencialidade: somente pessoas autorizadas acessam os dados.
+- Integridade: informações não podem ser alteradas indevidamente.
+- Disponibilidade: dados devem estar acessíveis quando necessários.
+- Autenticidade: garante que a identidade ou origem seja verdadeira.
+- Não Repúdio: impede que alguém negue uma ação ou comunicação comprovadamente realizada.
+
+### Slide 6 - O que é Cyber Security?
+
+![Cyber Security e redes digitais](imagens/slide-6.jpg)
+
+- Área responsável pela proteção de sistemas, redes e dispositivos.
+- Previne ataques digitais.
+- Identifica ameaças e responde a incidentes.
+- Protege informações contra criminosos virtuais.
+- Exemplos práticos:
+	- Aplicativos bancários com autenticação em duas etapas.
+	- Proteção de contas em redes sociais.
+	- Sistemas de segurança utilizados por empresas.
+
+## Tema 2 - Políticas de Segurança
+
+### Slide 7 - O que são Políticas de Segurança?
+
+![Políticas e regras de segurança](imagens/slide-7.jpg)
+
+- Conjunto de regras e procedimentos para proteger informações.
+- Estabelecem responsabilidades dos usuários.
+- Orientam o uso correto dos sistemas.
+- Reduzem riscos de ataques e vazamentos.
+- Exemplos de regras empresariais:
+	- Não compartilhar senhas.
+	- Bloquear o computador ao sair.
+	- Utilizar senhas fortes.
+	- Não abrir anexos suspeitos. 
+
+### Slide 8 - Mecanismos de Segurança
+
+![Identificação e autenticação](imagens/slide-8.jpg)
+
+- Identificação: informar quem está tentando acessar o sistema.
+- Autenticação: comprovar a identidade do usuário.
+- Controle de acesso: definir o que cada usuário pode acessar.
+- Mitigação: reduzir os riscos e os impactos de ameaças.
+- Auditoria: registrar e analisar atividades.
+- Recuperação: restaurar dados e sistemas por meio de backups e planos de recuperação de desastres.
+- Exemplo: funcionário utiliza login e senha para acessar apenas os arquivos autorizados.
+
+## Tema 3 - Planos de Contingência
+
+### Slide 9 - O que são Planos de Contingência?
+
+![Backup e recuperação de dados](imagens/slide-9.jpg)
+
+- Conjunto de ações planejadas para situações de emergência.
+- Busca manter serviços essenciais funcionando.
+- Reduz prejuízos causados por incidentes.
+- Define responsabilidades e procedimentos de recuperação.
+- Exemplo: uma empresa perde acesso ao servidor principal e utiliza um backup para recuperar os dados.
+
+### Slide 10 - Etapas de um Plano de Contingência
+
+![Planejamento e organização](imagens/slide-10.jpg)
+
+- Levantamento: identificar sistemas, recursos e possíveis problemas.
+- Organização: definir responsáveis e equipes.
+- Classificação: estabelecer prioridades.
+- Documentação: registrar procedimentos e contatos.
+- Testes: simular situações para verificar se o plano funciona.
+
+### Slide 11 - Risco, Impacto e Probabilidade
+
+![Matriz e avaliação de riscos](imagens/slide-11.jpg)
+
+- Risco: possibilidade de ocorrer um evento prejudicial.
+- Impacto: tamanho do prejuízo causado.
+- Probabilidade: chance de o evento acontecer.
+- Matriz de risco: ferramenta que classifica os riscos conforme sua probabilidade e impacto.
+- Exemplo: falha no servidor
+	- Probabilidade: média.
+	- Impacto: alto.
+	- Classificação: risco elevado.
+
+## Tema 4 - Identificação de Vulnerabilidades
+
+### Slide 12 - Vulnerabilidades, Ameaças e Riscos
+
+![Vulnerabilidades e ameaças](imagens/slide-12.jpg)
+
+- Vulnerabilidade: falha ou fraqueza que pode ser explorada.
+- Ameaça: algo capaz de causar danos.
+- Risco: possibilidade de uma ameaça explorar uma vulnerabilidade e causar prejuízo.
+- Exemplo: computador sem atualização (vulnerabilidade), criminoso virtual (ameaça) e invasão do equipamento (risco concretizado).
+
+### Slide 13 - Tipos de Vulnerabilidades
+
+![Computadores e falhas de segurança](imagens/slide-13.jpg)
+
+- Humanas: senhas fracas, compartilhamento de informações e falta de treinamento.
+- Software: programas desatualizados e falhas de programação.
+- Ambientais: falta de controle de acesso físico, incêndios e problemas elétricos.
+- Exemplo prático: computador de laboratório sem senha de acesso e com programas desatualizados.
+
+### Slide 14 - Método STRIDE
+
+![Método STRIDE e ameaças digitais](imagens/slide-14.jpg)
+
+- Modelo utilizado para identificar ameaças em sistemas.
+- S - Spoofing: falsificação de identidade.
+- T - Tampering: adulteração de informações.
+- R - Repudiation: negação de ações realizadas.
+- I - Information Disclosure: exposição de informações.
+- D - Denial of Service: negação de serviço.
+- E - Elevation of Privilege: elevação indevida de privilégios.
+- Exemplo: usuário mal-intencionado tenta acessar uma conta utilizando a identidade de outra pessoa.
+
+## Tema 5 - Criptografia
+
+### Slide 15 - Conceitos Básicos de Criptografia
+
+![Texto cifrado e códigos](imagens/slide-15.jpg)
+
+- Texto claro: mensagem original e legível.
+- Texto cifrado: mensagem transformada em um formato ilegível sem o processo adequado de decifragem.
+- Cifração: processo de transformar o texto claro em texto cifrado.
+- Decifragem: processo de recuperar a mensagem original.
+- Exemplo: transformar a mensagem "OLA" em "ROD" utilizando uma cifra de César com deslocamento de três posições.
+
+### Slide 16 - Cifra de César
+
+![Cifra de César e alfabeto](imagens/slide-16.jpg)
+
+- Método antigo de criptografia.
+- Substitui cada letra por outra algumas posições à frente no alfabeto.
+- Utiliza uma chave numérica.
+- Exemplo com deslocamento de 3 posições:
+	- Texto original > Texto cifrado
+	- "A" > "D"
+	- "B" > "E"
+	- "C" > "F"
+	- Resultado: "OLA" > "ROD"
+- É simples, mas não oferece segurança adequada atualmente.
+
+### Slide 17 - Criptografia Moderna
+
+![Criptografia moderna e chaves digitais](imagens/slide-17.jpg)
+
+- Chave simétrica: utiliza a mesma chave para cifrar e decifrar.
+- Chave assimétrica: utiliza um par de chaves, pública e privada.
+- Hash: gera um resumo de tamanho definido a partir de uma informação, sendo utilizado para verificar integridade.
+- Exemplos de utilização:
+	- SSL/TLS: proteção de conexões na internet.
+	- VPN: criação de conexões privadas e protegidas.
+	- WhatsApp: criptografia de ponta a ponta nas mensagens pessoais.
+	- Assinatura digital: comprovação de autoria e integridade de documentos.
+
+## Tema 6 - Engenharia Social
+
+### Slide 18 - O que é Engenharia Social?
+
+![Manipulação e engenharia social](imagens/slide-18.jpg)
+
+- Técnica de manipulação psicológica.
+- Explora a confiança e o comportamento humano.
+- Induz pessoas a fornecer informações ou realizar ações.
+- Pode ser utilizada para roubar senhas e dados pessoais.
+- Exemplo: criminoso se passa por funcionário do banco e solicita a senha da vítima.
+
+### Slide 19 - Gatilhos Emocionais e Tipos de Golpes
+
+![Phishing, smishing e golpes](imagens/slide-19.jpg)
+
+- Gatilhos emocionais:
+	- Medo.
+	- Urgência.
+	- Curiosidade.
+	- Confiança.
+	- Ganância.
+	- Autoridade.
+- Principais tipos:
+	- Phishing: mensagens e sites falsos.
+	- Smishing: golpes por SMS.
+	- Pretexting: criação de uma história falsa para obter informações.
+	- Quid Pro Quo: oferta de algo em troca de informações ou acesso. 
+
+### Slide 20 - Exemplos de Engenharia Social e Prevenção
+
+![Mensagens falsas e fraudes](imagens/slide-20.jpg)
+
+- Exemplos de golpes:
+	- Falso funcionário de banco.
+	- Mensagem falsa de entrega.
+	- Promoções inexistentes.
+	- Falso suporte técnico.
+	- Clonagem de WhatsApp.
+- Como se proteger:
+	- Verificar remetentes e endereços.
+	- Não clicar em links suspeitos.
+	- Nunca compartilhar códigos de autenticação.
+	- Confirmar solicitações por canais oficiais.
+
+## Tema 7 - Segurança em Redes e Dispositivos Móveis
+
+### Slide 21 - Ferramentas de Segurança em Redes
+
+![Firewall, antivírus e proteção de rede](imagens/slide-21.jpg)
+
+- Firewall: controla o tráfego de entrada e saída da rede.
+- Antivírus: identifica e ajuda a remover programas maliciosos.
+- IDS: sistema que detecta atividades suspeitas.
+- IPS: sistema que detecta e pode bloquear atividades maliciosas.
+- Exemplo: firewall impedindo uma conexão não autorizada.
+
+### Slide 22 - Wi-Fi Seguro e Proteção de Celulares
+
+![Wi-Fi seguro e proteção de celular](imagens/slide-22.jpg)
+
+- Cuidados com redes Wi-Fi:
+	- Utilizar senhas fortes.
+	- Preferir redes com WPA2 ou WPA3.
+	- Evitar redes públicas para operações sensíveis.
+	- Manter o roteador atualizado.
+- Boas práticas no celular:
+	- Utilizar bloqueio de tela.
+	- Atualizar aplicativos e sistema operacional.
+	- Instalar aplicativos de fontes confiáveis.
+	- Ativar autenticação em duas etapas.
+	- Evitar permissões desnecessárias.
+
+## Tema 8 - LGPD
+
+### Slide 23 - O que é a LGPD?
+
+![Privacidade e proteção de dados](imagens/slide-23.jpg)
+
+- Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018).
+- Regulamenta o tratamento de dados pessoais no Brasil.
+- Protege a privacidade dos cidadãos.
+- Estabelece regras para empresas e organizações.
+- Exemplo: uma loja precisa ter uma finalidade legítima para coletar e utilizar dados de seus clientes.
+
+### Slide 24 - Tipos de Dados e Direitos dos Usuários
+
+![Dados pessoais e identidade](imagens/slide-24.jpg)
+
+- Dados pessoais:
+	- Nome.
+	- CPF.
+	- Endereço.
+	- Telefone.
+	- E-mail.
+- Dados pessoais sensíveis:
+	- Origem racial ou étnica.
+	- Convicção religiosa.
+	- Dados de saúde.
+	- Dados biométricos.
+- Direitos dos titulares:
+	- Confirmar o tratamento dos dados.
+	- Acessar suas informações.
+	- Solicitar correção.
+	- Solicitar eliminação nos casos previstos em lei.
+	- Revogar o consentimento, quando aplicável. 
+
+### Slide 25 - Obrigações das Empresas
+
+![Proteção de dados nas empresas](imagens/slide-25.jpg)
+
+- Proteger os dados coletados.
+- Informar as finalidades do tratamento.
+- Adotar medidas de segurança.
+- Respeitar os direitos dos titulares.
+- Comunicar incidentes de segurança nos casos e condições previstos na legislação.
+- Exemplo: empresa que sofre vazamento de dados deve avaliar o incidente e cumprir as obrigações legais de comunicação aplicáveis.
+
+## Tema 9 - Footprint
+
+### Slide 26 - O que é Footprint Digital?
+
+![Pegada digital](imagens/slide-26.jpg)
+
+- Significa pegada digital.
+- Conjunto de informações deixadas por uma pessoa ou organização na internet.
+- Pode incluir publicações, comentários, fotos e informações públicas.
+- Pode ser utilizado para identificar hábitos e comportamentos.
+- Exemplo: publicações em redes sociais que revelam local de trabalho, rotina e viagens.
+
+### Slide 27 - Como Criminosos Coletam Informações?
+
+![Rastreamento e coleta de informações](imagens/slide-27.jpg)
+
+- Pesquisa em redes sociais.
+- Consulta a sites públicos.
+- Análise de domínios e páginas.
+- Coleta de informações expostas na internet.
+- Ferramentas e recursos utilizados em reconhecimento digital:
+	- Google Dorks.
+	- WHOIS.
+	- Shodan.
+	- Maltego.
+- Atenção: essas ferramentas também podem ser utilizadas legalmente por profissionais de segurança para auditorias e reconhecimento autorizado.
+
+## Tema 10 - Testes de Penetração
+
+### Slide 28 - O que são Testes de Penetração (Pentests)?
+
+![Testes de penetração e segurança](imagens/slide-28.jpg)
+
+- Testes controlados para avaliar a segurança de sistemas.
+- Identificam falhas que podem ser exploradas.
+- Ajudam a prevenir invasões reais.
+- Devem ser realizados com autorização do responsável pelo sistema.
+- Diferença entre varredura e invasão controlada:
+	- Varredura: procura possíveis falhas e serviços expostos.
+	- Pentest: avalia, de forma controlada, se as vulnerabilidades podem ser exploradas e quais seriam seus impactos. 
+
+### Slide 29 - Tipos de Testes de Penetração
+
+![Hacker ético e testes de sistemas](imagens/slide-29.jpg)
+
+- Caixa preta: profissional não recebe informações internas do sistema.
+- Caixa branca: profissional recebe informações detalhadas sobre o ambiente.
+- Caixa cinza: profissional recebe informações parciais.
+- Exemplo prático: testar a segurança de um sistema escolar com diferentes níveis de informação disponibilizada ao avaliador.
+
+## Conclusão e Referências
+
+### Slide 30 - Conclusão e Referências
+
+![Rede digital protegida e segurança global](imagens/slide-30.jpg)
+
+- Conclusão:
+	- A segurança da informação é essencial na sociedade conectada
+	- O uso de IA pode contribui para o aumento de incidentes de segurança.
+	- A proteção depende de tecnologias, processos e pessoas.
+	- Políticas de segurança e prevenção reduzem riscos.
+	- Conhecimento e conscientização são fundamentais para evitar ataques.
+	- Todos têm responsabilidade na proteção das informações.
+- Referências bibliográficas e fontes de pesquisa:
+	- BRASIL. Lei nº 13.709/2018 - Lei Geral de Proteção de Dados Pessoais.
+	- ANPD - Autoridade Nacional de Proteção de Dados.
+	- CERT.br - Cartilha de Segurança para Internet.
+	- Pixabay
+	- NIST - National Institute of Standards and Technology.
+	- OWASP - Open Worldwide Application Security Project.
+	- Apostila da disciplina.
+
