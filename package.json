@@ -1,0 +1,20 @@
+{
+  "name": "chave-de-ouro",
+  "version": "1.0.0",
+  "description": "Aplicacao web em Node.js para criptografar e compartilhar textos protegidos por senha (baseada nos wireframes em Excalidraw).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "criptografia",
+    "aes-256-gcm",
+    "nodejs",
+    "seguranca-da-informacao"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
