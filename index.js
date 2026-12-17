@@ -12,7 +12,8 @@ app.get('/', (req, res) => {
     <h1>Hello World - Chave de Ouro!</h1>
     <p><strong>Valor de VARIAVEL_EXEMPLO:</strong> ${variavelExemplo}</p>
     <hr>
-    <small>Dica para devs: configure no arquivo <code>.env</code> local ou na aba <strong>Environment</strong> do Render.</small>
+    <p><small>Dica para devs: configure no arquivo <code>.env</code> na aba <strong>Environment</strong> do Render.</small></p>
+    <p><small>16/12/2026 22:52 : Teste para confirmar que um commit na main realiza auto-deploy na plataforma Render</small></p>
   `);
 });
 
