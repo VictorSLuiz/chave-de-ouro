@@ -1,26 +1,16 @@
-'use strict';
+"use strict";
 
-/**
- * Escapes HTML special characters to prevent XSS when rendering user content.
- * @param {string} value
- * @returns {string}
- */
 function escapeHtml(value) {
   return String(value)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
 }
-
-/**
- * Renders the shared mobile-first wireframe shell.
- * @param {{ title: string, activeNav: 'home' | 'novo' | 'sobre' | '', body: string }} options
- * @returns {string}
- */
 function renderLayout({ title, activeNav, body }) {
-  const navClass = (name) => (activeNav === name ? 'nav-link active' : 'nav-link');
+  const navClass = (name) =>
+    activeNav === name ? "nav-link active" : "nav-link";
 
   return `<!DOCTYPE html>
 <html lang="pt-BR">
@@ -43,11 +33,11 @@ function renderLayout({ title, activeNav, body }) {
           <span>Chave de Ouro</span>
         </a>
         <nav class="nav-pill" aria-label="Navegação principal">
-          <a href="/" class="${navClass('home')}">Home</a>
+          <a href="/" class="${navClass("home")}">Home</a>
           <span class="nav-sep" aria-hidden="true">|</span>
-          <a href="/novo" class="${navClass('novo')}">Novo</a>
+          <a href="/novo" class="${navClass("novo")}">Novo</a>
           <span class="nav-sep" aria-hidden="true">|</span>
-          <a href="/sobre" class="${navClass('sobre')}">Sobre</a>
+          <a href="/sobre" class="${navClass("sobre")}">Sobre</a>
         </nav>
       </header>
       <main class="main-content">
@@ -60,11 +50,6 @@ function renderLayout({ title, activeNav, body }) {
 </html>`;
 }
 
-/**
- * Tela 1: Home - lista de textos cifrados e botão "novo texto".
- * @param {Array<{ id: string, ciphertext: string }>} messages
- * @returns {string}
- */
 function renderHome(messages) {
   let listHtml;
   if (messages.length === 0) {
@@ -89,13 +74,13 @@ function renderHome(messages) {
             <p class="cipher-preview">${escapeHtml(preview)}</p>
           </a>`;
       })
-      .join('');
+      .join("");
     listHtml = `<div class="card-list">${cards}</div>`;
   }
 
   return renderLayout({
-    title: 'Home',
-    activeNav: 'home',
+    title: "Home",
+    activeNav: "home",
     body: `
       ${listHtml}
       <div class="actions-stack">
@@ -105,14 +90,10 @@ function renderHome(messages) {
   });
 }
 
-/**
- * Tela 2: Sobre / Como funciona.
- * @returns {string}
- */
 function renderAbout() {
   return renderLayout({
-    title: 'Sobre',
-    activeNav: 'sobre',
+    title: "Sobre",
+    activeNav: "sobre",
     body: `
       <h1 class="screen-title">Sobre / Como funciona</h1>
       <div class="panel-box">
@@ -141,20 +122,15 @@ function renderAbout() {
   });
 }
 
-/**
- * Tela 3: Novo texto legível e senha para criptografar.
- * @param {{ error?: string, texto?: string }} [state]
- * @returns {string}
- */
 function renderNewForm(state = {}) {
   const errorBanner = state.error
     ? `<div class="alert alert-error" role="alert">${escapeHtml(state.error)}</div>`
-    : '';
-  const textoValue = state.texto ? escapeHtml(state.texto) : '';
+    : "";
+  const textoValue = state.texto ? escapeHtml(state.texto) : "";
 
   return renderLayout({
-    title: 'Novo texto',
-    activeNav: 'novo',
+    title: "Novo texto",
+    activeNav: "novo",
     body: `
       ${errorBanner}
       <form method="POST" action="/novo" class="main-content" novalidate>
@@ -197,16 +173,11 @@ function renderNewForm(state = {}) {
   });
 }
 
-/**
- * Tela 4: Exibe texto cifrado + botões "descriptografar" e "compartilhar link".
- * @param {{ id: string, ciphertext: string }} message
- * @returns {string}
- */
 function renderCipherView(message) {
   const safeId = escapeHtml(message.id);
   return renderLayout({
     title: `Texto cifrado (${safeId})`,
-    activeNav: '',
+    activeNav: "",
     body: `
       <h1 class="screen-title">Texto cifrado:</h1>
       <div class="panel-box">
@@ -223,20 +194,15 @@ function renderCipherView(message) {
   });
 }
 
-/**
- * Tela 5: Informa senha para descriptografar.
- * @param {{ id: string, error?: string }} options
- * @returns {string}
- */
 function renderPasswordPrompt({ id, error }) {
   const safeId = escapeHtml(id);
   const errorBanner = error
     ? `<div class="alert alert-error" role="alert">${escapeHtml(error)}</div>`
-    : '';
+    : "";
 
   return renderLayout({
     title: `Descriptografar (${safeId})`,
-    activeNav: '',
+    activeNav: "",
     body: `
       ${errorBanner}
       <form method="POST" action="/${safeId}/senha" class="panel-box" novalidate>
@@ -267,16 +233,11 @@ function renderPasswordPrompt({ id, error }) {
   });
 }
 
-/**
- * Tela 6: Exibe texto legível revelado + botão "compartilhar texto".
- * @param {{ id: string, plaintext: string }} options
- * @returns {string}
- */
 function renderRevealedText({ id, plaintext }) {
   const safeId = escapeHtml(id);
   return renderLayout({
     title: `Texto revelado (${safeId})`,
-    activeNav: '',
+    activeNav: "",
     body: `
       <h1 class="screen-title">Texto revelado:</h1>
       <div class="panel-box">
@@ -293,15 +254,10 @@ function renderRevealedText({ id, plaintext }) {
   });
 }
 
-/**
- * Tela 404 para IDs inexistentes ou rotas não encontradas.
- * @param {string} [message]
- * @returns {string}
- */
-function renderNotFound(message = 'Texto cifrado não encontrado.') {
+function renderNotFound(message = "Texto cifrado não encontrado.") {
   return renderLayout({
-    title: 'Não encontrado',
-    activeNav: '',
+    title: "Não encontrado",
+    activeNav: "",
     body: `
       <div class="panel-box">
         <h1 class="screen-title">404 — Não encontrado</h1>

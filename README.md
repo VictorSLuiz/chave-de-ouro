@@ -37,3 +37,14 @@ node --test
 Variáveis de ambiente opcionais:
 - `PORT`: porta HTTP (padrão `3000`)
 - `HOST`: endereço de bind (padrão `0.0.0.0`)
+
+## Arquitetura (MVC)
+
+```
+src/
+  models/       crypto.js, storage.js, messages.js (regras), revealTokens.js
+  views/        views.js (templates HTML)
+  controllers/  pagesController.js (telas), apiController.js (/api/*)
+  http/         helpers.js (body, cookies, respostas)
+  app.js        tabela de rotas [método, regex, handler]
+```
