@@ -6,8 +6,8 @@ const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
 
-const { generateId, encryptText, decryptText } = require('../src/crypto');
-const { MessageStore } = require('../src/storage');
+const { generateId, encryptText, decryptText } = require('../src/models/crypto');
+const { MessageStore } = require('../src/models/storage');
 const { createApp } = require('../src/app');
 
 test('generateId creates 11-character alphanumeric URL-safe IDs', () => {
