@@ -16,5 +16,17 @@
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"
+  "description": "App para compartilhar mensagens secretas",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0 <25.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.23.1"
   }
 }
